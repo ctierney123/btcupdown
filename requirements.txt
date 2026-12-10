@@ -1,0 +1,5 @@
+requests>=2.32.0
+pyarrow>=18.0.0
+websockets>=14.0
+numpy>=1.26
+scikit-learn>=1.4

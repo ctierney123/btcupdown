@@ -1,0 +1,22 @@
+---
+description: Write project notes in agents/ so the next session does not repeat a solved problem
+alwaysApply: true
+---
+
+# Agent notes
+
+Read `agents/README.md` before a data or modeling change.
+
+Write a short note in `agents/` when any of these happens:
+
+- A bug, API quirk, or failed request took time to diagnose. Add the fact to `agents/bugs.md`.
+- A field meaning, date cut, or endpoint fact should outlive this chat. Add it to `agents/data-sources.md`.
+- Two methods can reach the same goal. Record the choice and the reason in `agents/methodologies.md`.
+
+Do not leave that fact only in the chat.
+
+Example: Gamma keyset paging returned the same page when the request used `cursor`. The working parameter is `after_cursor`. That fact belongs in `agents/bugs.md`.
+
+Skip a method that `agents/methodologies.md` already records as rejected, unless the note says the reason no longer applies.
+
+Keep each note to the fact, the date, and the endpoint or file it affects.

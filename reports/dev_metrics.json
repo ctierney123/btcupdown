@@ -1,0 +1,4138 @@
+{
+  "version": "2026-12-08a",
+  "tasks": [
+    {
+      "name": "5m_point_legacy",
+      "horizon": "5m",
+      "regime": "point",
+      "label_mode": "legacy",
+      "split_mode": "locked",
+      "train_n": 22579,
+      "val_n": 5645,
+      "later_n": 10656,
+      "train_rate": 0.09482262279108906,
+      "val_rate": 0.10522586359610274,
+      "cut_value": 16.11,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.22179947248887627,
+          "val_ap": 0.24789889089174896,
+          "val_roc": 0.7507947554472995,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.27038164405806686,
+          "val_ap": 0.2545443615647126,
+          "val_roc": 0.744939495929399,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rf",
+          "train_ap": 0.27635399451560483,
+          "val_ap": 0.2554011660386382,
+          "val_roc": 0.7472109399945472,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.09999850585420261,
+          "val_ap": 0.10010462418597249,
+          "val_roc": 0.4583484151886449,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.2172801921861126,
+          "val_ap": 0.2713014675539734,
+          "val_roc": 0.7661405848893474,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.2714503025183976,
+          "val_ap": 0.27586416447019707,
+          "val_roc": 0.7675271156759972,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.27564105133588734,
+          "val_ap": 0.2761574220751326,
+          "val_roc": 0.7700405360274692,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.09999850585420261,
+          "val_ap": 0.10010462418597249,
+          "val_roc": 0.4583484151886449,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.2526585265178848,
+          "val_ap": 0.2939248775430876,
+          "val_roc": 0.7881500946240602,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.3245168965526089,
+          "val_ap": 0.3274216384462674,
+          "val_roc": 0.7912762882570841,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.32430332448088106,
+          "val_ap": 0.3231576196461599,
+          "val_roc": 0.7885733864747921,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.22179947248887627,
+          "val_ap": 0.24789889089174896,
+          "val_roc": 0.7507947554472995,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.27038164405806686,
+          "val_ap": 0.2545443615647126,
+          "val_roc": 0.744939495929399,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rf",
+          "train_ap": 0.27635399451560483,
+          "val_ap": 0.2554011660386382,
+          "val_roc": 0.7472109399945472,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.11083745342572805,
+          "val_ap": 0.12360767067423216,
+          "val_roc": 0.5119015003196354,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.2197295487113236,
+          "val_ap": 0.2938218738934801,
+          "val_roc": 0.7823249988167826,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.28756078607833296,
+          "val_ap": 0.2916951857474128,
+          "val_roc": 0.7866567409727181,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.28802489512822127,
+          "val_ap": 0.2924992236952147,
+          "val_roc": 0.7850137353206051,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.11083745342572805,
+          "val_ap": 0.12360767067423216,
+          "val_roc": 0.5119015003196354,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.25437818698367287,
+          "val_ap": 0.30659426955188046,
+          "val_roc": 0.7945807977484873,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.3377161761528042,
+          "val_ap": 0.34262384760431824,
+          "val_roc": 0.801632440020878,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.3340289723661319,
+          "val_ap": 0.32420076889137045,
+          "val_roc": 0.7945677990223626,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.22179947248887627,
+          "val_ap": 0.24789889089174896,
+          "val_roc": 0.7507947554472995,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.27038164405806686,
+          "val_ap": 0.2545443615647126,
+          "val_roc": 0.744939495929399,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rf",
+          "train_ap": 0.27635399451560483,
+          "val_ap": 0.2554011660386382,
+          "val_roc": 0.7472109399945472,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.14362490188018648,
+          "val_ap": 0.16222296643549383,
+          "val_roc": 0.5566087856723374,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.22749156978611523,
+          "val_ap": 0.2843257450739811,
+          "val_roc": 0.7770595148342129,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.3201181711132225,
+          "val_ap": 0.3230904646802271,
+          "val_roc": 0.7948891008681148,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.315701514459225,
+          "val_ap": 0.3217211784706729,
+          "val_roc": 0.7957886793760878,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.14362490188018648,
+          "val_ap": 0.16222296643549383,
+          "val_roc": 0.5566087856723374,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.25949892298508126,
+          "val_ap": 0.30582737805871374,
+          "val_roc": 0.7924950021564553,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.366665449726114,
+          "val_ap": 0.3615126315960162,
+          "val_roc": 0.8086467526182435,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.3524992616525608,
+          "val_ap": 0.35231469907484675,
+          "val_roc": 0.8013468013468013,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.22179947248887627,
+          "val_ap": 0.24789889089174896,
+          "val_roc": 0.7507947554472995,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.27038164405806686,
+          "val_ap": 0.2545443615647126,
+          "val_roc": 0.744939495929399,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rf",
+          "train_ap": 0.27635399451560483,
+          "val_ap": 0.2554011660386382,
+          "val_roc": 0.7472109399945472,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.2805777751336912,
+          "val_ap": 0.32181099409581715,
+          "val_roc": 0.6692384146353657,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.3212639829616105,
+          "val_ap": 0.3716619146801066,
+          "val_roc": 0.7957996782981934,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.4231452621090193,
+          "val_ap": 0.44875740109865025,
+          "val_roc": 0.8280400187448297,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.42266732212593866,
+          "val_ap": 0.4242187074775869,
+          "val_roc": 0.8189214123682546,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.2805777751336912,
+          "val_ap": 0.32181099409581715,
+          "val_roc": 0.6692384146353657,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.3474945164430219,
+          "val_ap": 0.39179701886879253,
+          "val_roc": 0.8114114816747958,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.45573079844865194,
+          "val_ap": 0.47319381931993026,
+          "val_roc": 0.8366696730387089,
+          "val_base": 0.10522586359610274
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.4513544023434213,
+          "val_ap": 0.4517258403489752,
+          "val_roc": 0.8233056493796942,
+          "val_base": 0.10522586359610274
+        }
+      ]
+    },
+    {
+      "name": "5m_twap60_legacy",
+      "horizon": "5m",
+      "regime": "twap60",
+      "label_mode": "legacy",
+      "split_mode": "locked",
+      "train_n": 18202,
+      "val_n": 4550,
+      "later_n": 9703,
+      "train_rate": 0.06372926052082188,
+      "val_rate": 0.056043956043956046,
+      "cut_value": 16.11,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.13842742487242782,
+          "val_ap": 0.1280752738076927,
+          "val_roc": 0.7187235499554885,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.20426461459085943,
+          "val_ap": 0.1308438757841982,
+          "val_roc": 0.7095373096852245,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.07934443430705085,
+          "val_ap": 0.06861551488089554,
+          "val_roc": 0.5138277522883425,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.16264237065003465,
+          "val_ap": 0.16705105624666694,
+          "val_roc": 0.74695610490995,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.24968868631617538,
+          "val_ap": 0.1347472299605021,
+          "val_roc": 0.733034764546098,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.07934443430705085,
+          "val_ap": 0.06861551488089554,
+          "val_roc": 0.5138277522883425,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.1695294955359867,
+          "val_ap": 0.17266111513360485,
+          "val_roc": 0.7661841174187952,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.2506761744937248,
+          "val_ap": 0.14942926462352285,
+          "val_roc": 0.7498847268826041,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.2588110452176915,
+          "val_ap": 0.1690273198313389,
+          "val_roc": 0.7608756191650118,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.13842742487242782,
+          "val_ap": 0.1280752738076927,
+          "val_roc": 0.7187235499554885,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.20426461459085943,
+          "val_ap": 0.1308438757841982,
+          "val_roc": 0.7095373096852245,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.09503734233567956,
+          "val_ap": 0.09966326095188628,
+          "val_roc": 0.5355347074801982,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.1661608842822569,
+          "val_ap": 0.16117065828156446,
+          "val_roc": 0.740267981464996,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.24951811406937385,
+          "val_ap": 0.14286048931295264,
+          "val_roc": 0.7552754000319569,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.09503734233567956,
+          "val_ap": 0.09966326095188628,
+          "val_roc": 0.5355347074801982,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.17132922429065592,
+          "val_ap": 0.16846061998205208,
+          "val_roc": 0.7591800771530964,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.2778168234823346,
+          "val_ap": 0.14950865082002607,
+          "val_roc": 0.761274623935721,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.27238947192427426,
+          "val_ap": 0.1513769865506162,
+          "val_roc": 0.7616635851080829,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.13842742487242782,
+          "val_ap": 0.1280752738076927,
+          "val_roc": 0.7187235499554885,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.20426461459085943,
+          "val_ap": 0.1308438757841982,
+          "val_roc": 0.7095373096852245,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.1087094599271565,
+          "val_ap": 0.09057423724137222,
+          "val_roc": 0.5607523568216577,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.1704480936649093,
+          "val_ap": 0.16875279594776885,
+          "val_roc": 0.7426638361980415,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.2783450543105622,
+          "val_ap": 0.15016819966818504,
+          "val_roc": 0.7580013239288731,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.1087094599271565,
+          "val_ap": 0.09057423724137222,
+          "val_roc": 0.5607523568216577,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.17528023313894,
+          "val_ap": 0.17658842066889768,
+          "val_roc": 0.7614225387477459,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.2944165658863073,
+          "val_ap": 0.15284866388467463,
+          "val_roc": 0.7651843228560341,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.27651714732523536,
+          "val_ap": 0.15527471803713538,
+          "val_roc": 0.7660955511424593,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.13842742487242782,
+          "val_ap": 0.1280752738076927,
+          "val_roc": 0.7187235499554885,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.20426461459085943,
+          "val_ap": 0.1308438757841982,
+          "val_roc": 0.7095373096852245,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.11546978021198445,
+          "val_ap": 0.10222077752625451,
+          "val_roc": 0.5656490675431989,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.1747149806611349,
+          "val_ap": 0.18518159504634057,
+          "val_roc": 0.7498039215686274,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.2692888078553062,
+          "val_ap": 0.1699934948507362,
+          "val_roc": 0.7627473806752036,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.11546978021198445,
+          "val_ap": 0.10222077752625451,
+          "val_roc": 0.5656490675431989,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.17985127390463268,
+          "val_ap": 0.18870604814362724,
+          "val_roc": 0.7704754730763086,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.3022450794853092,
+          "val_ap": 0.16891624803670907,
+          "val_roc": 0.7703622543313018,
+          "val_base": 0.056043956043956046
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.29206252654787485,
+          "val_ap": 0.16085102747722568,
+          "val_roc": 0.769724029309046,
+          "val_base": 0.056043956043956046
+        }
+      ]
+    },
+    {
+      "name": "5m_twap60_settlement",
+      "horizon": "5m",
+      "regime": "twap60",
+      "label_mode": "settlement",
+      "split_mode": "locked",
+      "train_n": 18202,
+      "val_n": 4550,
+      "later_n": 9703,
+      "train_rate": 0.10004395121415229,
+      "val_rate": 0.0832967032967033,
+      "cut_value": 96.34168346202746,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.2659422459803855,
+          "val_ap": 0.18804210737656077,
+          "val_roc": 0.7231588382910269,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.3574574388993892,
+          "val_ap": 0.22617722229018794,
+          "val_roc": 0.7381625484166651,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.16255475976444378,
+          "val_ap": 0.14418876907540346,
+          "val_roc": 0.5306668927112637,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.5197194277810164,
+          "val_ap": 0.4696797596813414,
+          "val_roc": 0.8666866142589016,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.5859412943446421,
+          "val_ap": 0.49386555765626283,
+          "val_roc": 0.8838436522059275,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.16255475976444378,
+          "val_ap": 0.14418876907540346,
+          "val_roc": 0.5306668927112637,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.5239645040113716,
+          "val_ap": 0.47077811721768775,
+          "val_roc": 0.871267812873029,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.5978204702750128,
+          "val_ap": 0.5017743383728743,
+          "val_roc": 0.8907641593639712,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.5554269427261701,
+          "val_ap": 0.44603910278322395,
+          "val_roc": 0.886076686051256,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.2659422459803855,
+          "val_ap": 0.18804210737656077,
+          "val_roc": 0.7231588382910269,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.3574574388993892,
+          "val_ap": 0.22617722229018794,
+          "val_roc": 0.7381625484166651,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.2311232595784512,
+          "val_ap": 0.21222056816149912,
+          "val_roc": 0.5644021510505064,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.6406203033604786,
+          "val_ap": 0.5986675020533121,
+          "val_roc": 0.9081609479703113,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.7119939106867342,
+          "val_ap": 0.6242903306755824,
+          "val_roc": 0.9226016552284304,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.2311232595784512,
+          "val_ap": 0.21222056816149912,
+          "val_roc": 0.5644021510505064,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.6433305203342035,
+          "val_ap": 0.6082021564500931,
+          "val_roc": 0.9173568723356205,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.7158190942417475,
+          "val_ap": 0.6256310368549396,
+          "val_roc": 0.9235650859781289,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.6602663137768938,
+          "val_ap": 0.542538146798659,
+          "val_roc": 0.9229786773734208,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.2659422459803855,
+          "val_ap": 0.18804210737656077,
+          "val_roc": 0.7231588382910269,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.3574574388993892,
+          "val_ap": 0.22617722229018794,
+          "val_roc": 0.7381625484166651,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.21219324629620007,
+          "val_ap": 0.18167911997318398,
+          "val_roc": 0.5323818374009763,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.6970615846218909,
+          "val_ap": 0.6457573761041593,
+          "val_roc": 0.927664885511153,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.7641678096118483,
+          "val_ap": 0.6718643234020153,
+          "val_roc": 0.9391343293212526,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.21219324629620007,
+          "val_ap": 0.18167911997318398,
+          "val_roc": 0.5323818374009763,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.698823056148063,
+          "val_ap": 0.6535375202572471,
+          "val_roc": 0.9354678522199708,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.7649999735215285,
+          "val_ap": 0.674959494809058,
+          "val_roc": 0.9412180725185649,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.7000561624148967,
+          "val_ap": 0.5888553938502556,
+          "val_roc": 0.9353103379345639,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.2659422459803855,
+          "val_ap": 0.18804210737656077,
+          "val_roc": 0.7231588382910269,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.3574574388993892,
+          "val_ap": 0.22617722229018794,
+          "val_roc": 0.7381625484166651,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.19229461507588286,
+          "val_ap": 0.1573993574707075,
+          "val_roc": 0.5048351824920025,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.722990420042521,
+          "val_ap": 0.6725003033555744,
+          "val_roc": 0.9358954813642888,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.7895837113156773,
+          "val_ap": 0.6881160258452069,
+          "val_roc": 0.9461933731399556,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.19229461507588286,
+          "val_ap": 0.1573993574707075,
+          "val_roc": 0.5048351824920025,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.7243732739261535,
+          "val_ap": 0.6794291132418385,
+          "val_roc": 0.9420284170952975,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.7918986569759388,
+          "val_ap": 0.6895327957236677,
+          "val_roc": 0.9479450079041808,
+          "val_base": 0.0832967032967033
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.7092600407133988,
+          "val_ap": 0.6158440113490302,
+          "val_roc": 0.9435966014869601,
+          "val_base": 0.0832967032967033
+        }
+      ]
+    },
+    {
+      "name": "5m_twap30_legacy",
+      "horizon": "5m",
+      "regime": "twap30",
+      "label_mode": "legacy",
+      "split_mode": "internal",
+      "train_n": 1210,
+      "val_n": 403,
+      "later_n": 403,
+      "train_rate": 0.09504132231404959,
+      "val_rate": 0.062034739454094295,
+      "cut_value": 16.11,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.16124224346994448,
+          "val_ap": 0.14644092852157656,
+          "val_roc": 0.6695238095238095,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.5519763890108256,
+          "val_ap": 0.06531459170519838,
+          "val_roc": 0.5092063492063492,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.12587244601948805,
+          "val_ap": 0.12668972166967812,
+          "val_roc": 0.5328042328042328,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.22423115194902493,
+          "val_ap": 0.16858922134192908,
+          "val_roc": 0.7007407407407408,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.8603152463900713,
+          "val_ap": 0.10101711096847059,
+          "val_roc": 0.6870899470899471,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.12587244601948805,
+          "val_ap": 0.12668972166967812,
+          "val_roc": 0.5328042328042328,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.23316407028080324,
+          "val_ap": 0.17015599757626412,
+          "val_roc": 0.7157671957671958,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.9318496283943662,
+          "val_ap": 0.09135374069339833,
+          "val_roc": 0.675873015873016,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.6495793886283794,
+          "val_ap": 0.1757742861038173,
+          "val_roc": 0.7564021164021164,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.16124224346994448,
+          "val_ap": 0.14644092852157656,
+          "val_roc": 0.6695238095238095,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.5519763890108256,
+          "val_ap": 0.06531459170519838,
+          "val_roc": 0.5092063492063492,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.14664743301929914,
+          "val_ap": 0.06841586600364707,
+          "val_roc": 0.49714285714285716,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.21023766129291285,
+          "val_ap": 0.1739755114314641,
+          "val_roc": 0.7453968253968254,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.8504269589216256,
+          "val_ap": 0.14008636578068487,
+          "val_roc": 0.7501587301587301,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.14664743301929914,
+          "val_ap": 0.06841586600364707,
+          "val_roc": 0.49714285714285716,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.2278530820300481,
+          "val_ap": 0.17526337725688987,
+          "val_roc": 0.7710052910052909,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.9352683469440154,
+          "val_ap": 0.12195745185353075,
+          "val_roc": 0.7026455026455027,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.6042839026005371,
+          "val_ap": 0.18043960798465683,
+          "val_roc": 0.7638095238095239,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.16124224346994448,
+          "val_ap": 0.14644092852157656,
+          "val_roc": 0.6695238095238095,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.5519763890108256,
+          "val_ap": 0.06531459170519838,
+          "val_roc": 0.5092063492063492,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.15327307253981481,
+          "val_ap": 0.0999436326892796,
+          "val_roc": 0.6227513227513227,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.21861848881551152,
+          "val_ap": 0.1473142688561427,
+          "val_roc": 0.7214814814814814,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.8071507285054339,
+          "val_ap": 0.20973801202023895,
+          "val_roc": 0.7582010582010582,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.15327307253981481,
+          "val_ap": 0.0999436326892796,
+          "val_roc": 0.6227513227513227,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.2513503075202005,
+          "val_ap": 0.15839978768669497,
+          "val_roc": 0.750899470899471,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.8734232172952059,
+          "val_ap": 0.13716299362427853,
+          "val_roc": 0.728042328042328,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.4676699419200162,
+          "val_ap": 0.18042867301122492,
+          "val_roc": 0.7801058201058202,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.16124224346994448,
+          "val_ap": 0.14644092852157656,
+          "val_roc": 0.6695238095238095,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.5519763890108256,
+          "val_ap": 0.06531459170519838,
+          "val_roc": 0.5092063492063492,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.23278323148302116,
+          "val_ap": 0.10814170577559806,
+          "val_roc": 0.6112169312169313,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.25854145107268184,
+          "val_ap": 0.12283538507581593,
+          "val_roc": 0.7022222222222223,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.7713299130588188,
+          "val_ap": 0.11059576599183793,
+          "val_roc": 0.7115343915343916,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.23278323148302116,
+          "val_ap": 0.10814170577559806,
+          "val_roc": 0.6112169312169313,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.2661314234588858,
+          "val_ap": 0.12551773431680285,
+          "val_roc": 0.7442328042328042,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.8917336966369331,
+          "val_ap": 0.09685680272293073,
+          "val_roc": 0.6486772486772486,
+          "val_base": 0.062034739454094295
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rf",
+          "train_ap": 0.4176768792298599,
+          "val_ap": 0.09167957781706282,
+          "val_roc": 0.5867724867724868,
+          "val_base": 0.062034739454094295
+        }
+      ]
+    },
+    {
+      "name": "5m_twap30_settlement",
+      "horizon": "5m",
+      "regime": "twap30",
+      "label_mode": "settlement",
+      "split_mode": "internal",
+      "train_n": 1210,
+      "val_n": 403,
+      "later_n": 403,
+      "train_rate": 0.1,
+      "val_rate": 0.017369727047146403,
+      "cut_value": 301.0839398434493,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.24930686682602832,
+          "val_ap": 0.023615700334237204,
+          "val_roc": 0.6064213564213564,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.5968528309305222,
+          "val_ap": 0.04588883873597299,
+          "val_roc": 0.6713564213564213,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.1685202019186846,
+          "val_ap": 0.0637516453258937,
+          "val_roc": 0.5826118326118326,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.518503499904904,
+          "val_ap": 0.21412277690232417,
+          "val_roc": 0.6634199134199134,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.8746216336879218,
+          "val_ap": 0.3156252661273228,
+          "val_roc": 0.79004329004329,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.1685202019186846,
+          "val_ap": 0.0637516453258937,
+          "val_roc": 0.5826118326118326,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.5278361720691302,
+          "val_ap": 0.2118538727967498,
+          "val_roc": 0.6821789321789322,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.9259022389510149,
+          "val_ap": 0.11493630559641796,
+          "val_roc": 0.8088023088023087,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.6341801849078796,
+          "val_ap": 0.08447506469561472,
+          "val_roc": 0.7846320346320347,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.24930686682602832,
+          "val_ap": 0.023615700334237204,
+          "val_roc": 0.6064213564213564,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.5968528309305222,
+          "val_ap": 0.04588883873597299,
+          "val_roc": 0.6713564213564213,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.2267762303218813,
+          "val_ap": 0.07556396334813817,
+          "val_roc": 0.6792929292929293,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.5323992644669163,
+          "val_ap": 0.21900193388392147,
+          "val_roc": 0.827922077922078,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.8761162566686383,
+          "val_ap": 0.15016734060135356,
+          "val_roc": 0.8502886002886003,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.2267762303218813,
+          "val_ap": 0.07556396334813817,
+          "val_roc": 0.6792929292929293,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.5697125673490765,
+          "val_ap": 0.21662634045383622,
+          "val_roc": 0.8253968253968254,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.950571087816504,
+          "val_ap": 0.262102784990209,
+          "val_roc": 0.8712121212121212,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.7206131314353961,
+          "val_ap": 0.10482481802428213,
+          "val_roc": 0.8856421356421356,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.24930686682602832,
+          "val_ap": 0.023615700334237204,
+          "val_roc": 0.6064213564213564,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.5968528309305222,
+          "val_ap": 0.04588883873597299,
+          "val_roc": 0.6713564213564213,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.42127668542505897,
+          "val_ap": 0.18555981059379403,
+          "val_roc": 0.5689033189033188,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.7226067576735175,
+          "val_ap": 0.6013631809312873,
+          "val_roc": 0.8813131313131313,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.9833297573654004,
+          "val_ap": 0.5783917340521114,
+          "val_roc": 0.9758297258297258,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.42127668542505897,
+          "val_ap": 0.18555981059379403,
+          "val_roc": 0.5689033189033188,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.7331668350117403,
+          "val_ap": 0.5792288069073783,
+          "val_roc": 0.8932178932178932,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.9835181518344209,
+          "val_ap": 0.5874286821646898,
+          "val_roc": 0.9758297258297258,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.7282872761359229,
+          "val_ap": 0.33991416936349095,
+          "val_roc": 0.9170274170274171,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.24930686682602832,
+          "val_ap": 0.023615700334237204,
+          "val_roc": 0.6064213564213564,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.5968528309305222,
+          "val_ap": 0.04588883873597299,
+          "val_roc": 0.6713564213564213,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.27949459705000906,
+          "val_ap": 0.17171509771245072,
+          "val_roc": 0.7200577200577201,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.7819274407816882,
+          "val_ap": 0.6160204081632653,
+          "val_roc": 0.9108946608946609,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.9773084731754607,
+          "val_ap": 0.4762816964926306,
+          "val_roc": 0.8820346320346321,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.27949459705000906,
+          "val_ap": 0.17171509771245072,
+          "val_roc": 0.7200577200577201,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.7925053867237382,
+          "val_ap": 0.5614703546952211,
+          "val_roc": 0.9130591630591631,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.9867120440965422,
+          "val_ap": 0.5881880894947097,
+          "val_roc": 0.9379509379509381,
+          "val_base": 0.017369727047146403
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.825010430857727,
+          "val_ap": 0.34939252091352696,
+          "val_roc": 0.8668831168831168,
+          "val_base": 0.017369727047146403
+        }
+      ]
+    },
+    {
+      "name": "15m_point_legacy",
+      "horizon": "15m",
+      "regime": "point",
+      "label_mode": "legacy",
+      "split_mode": "locked",
+      "train_n": 17126,
+      "val_n": 4282,
+      "later_n": 3552,
+      "train_rate": 0.06101833469578419,
+      "val_rate": 0.10018682858477347,
+      "cut_value": 16.11,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.18919848783838317,
+          "val_ap": 0.24386625667926853,
+          "val_roc": 0.7330134179342589,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.2527273670839097,
+          "val_ap": 0.24971704928998711,
+          "val_roc": 0.7345455392431776,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.07159503330822646,
+          "val_ap": 0.09430110379865332,
+          "val_roc": 0.4548376616894655,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.14676409693524853,
+          "val_ap": 0.2371777001485309,
+          "val_roc": 0.7551745771314938,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.2305824655770714,
+          "val_ap": 0.23707257268648538,
+          "val_roc": 0.7509336411490577,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.07159503330822646,
+          "val_ap": 0.09430110379865332,
+          "val_roc": 0.4548376616894655,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.20491828254931027,
+          "val_ap": 0.2613578503176648,
+          "val_roc": 0.7570578914985872,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.2981089968959829,
+          "val_ap": 0.2745505831635552,
+          "val_roc": 0.7544322620886337,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.298571441444151,
+          "val_ap": 0.27849190052415934,
+          "val_roc": 0.7606170108116643,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.18919848783838317,
+          "val_ap": 0.24386625667926853,
+          "val_roc": 0.7330134179342589,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.2527273670839097,
+          "val_ap": 0.24971704928998711,
+          "val_roc": 0.7345455392431776,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.07235380546589587,
+          "val_ap": 0.13430319313951566,
+          "val_roc": 0.5274405497608197,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.14474134617658538,
+          "val_ap": 0.25558813996600244,
+          "val_roc": 0.765427841472482,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.23375778531281355,
+          "val_ap": 0.22263720202180173,
+          "val_roc": 0.7376893372221688,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.07235380546589587,
+          "val_ap": 0.13430319313951566,
+          "val_roc": 0.5274405497608197,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.2025400457223835,
+          "val_ap": 0.27635772344258464,
+          "val_roc": 0.7623890081715153,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.29429425092722805,
+          "val_ap": 0.28378625594035883,
+          "val_roc": 0.7480980823830551,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.2915245013849969,
+          "val_ap": 0.2820157726968821,
+          "val_roc": 0.7580198156372566,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.18919848783838317,
+          "val_ap": 0.24386625667926853,
+          "val_roc": 0.7330134179342589,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.2527273670839097,
+          "val_ap": 0.24971704928998711,
+          "val_roc": 0.7345455392431776,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.09552391769652507,
+          "val_ap": 0.17727241664134713,
+          "val_roc": 0.5606414521545589,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.14841769359817553,
+          "val_ap": 0.25769748391172076,
+          "val_roc": 0.7705453988869511,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.24753206473908257,
+          "val_ap": 0.24214580816775833,
+          "val_roc": 0.7448444798561591,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.09552391769652507,
+          "val_ap": 0.17727241664134713,
+          "val_roc": 0.5606414521545589,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.20397789281577539,
+          "val_ap": 0.2766326960566243,
+          "val_roc": 0.7620157332070129,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.3021764625114987,
+          "val_ap": 0.28323734402041434,
+          "val_roc": 0.7577887118504819,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.3058731846608871,
+          "val_ap": 0.28574347151591273,
+          "val_roc": 0.7593531997892237,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.18919848783838317,
+          "val_ap": 0.24386625667926853,
+          "val_roc": 0.7330134179342589,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.2527273670839097,
+          "val_ap": 0.24971704928998711,
+          "val_roc": 0.7345455392431776,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.17400751475216852,
+          "val_ap": 0.2854115398930795,
+          "val_roc": 0.6578895626391084,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.206222165629112,
+          "val_ap": 0.32836301270431667,
+          "val_roc": 0.7919315739196351,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.310779300353102,
+          "val_ap": 0.3520948106180255,
+          "val_roc": 0.7726353151995509,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.17400751475216852,
+          "val_ap": 0.2854115398930795,
+          "val_roc": 0.6578895626391084,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.25723285761236536,
+          "val_ap": 0.3490251789186971,
+          "val_roc": 0.7823915854022264,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.36027250407312056,
+          "val_ap": 0.37899929061030657,
+          "val_roc": 0.7800623980224293,
+          "val_base": 0.10018682858477347
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.3632116857088571,
+          "val_ap": 0.3754102191599337,
+          "val_roc": 0.7811658883550915,
+          "val_base": 0.10018682858477347
+        }
+      ]
+    },
+    {
+      "name": "15m_twap60_legacy",
+      "horizon": "15m",
+      "regime": "twap60",
+      "label_mode": "legacy",
+      "split_mode": "locked",
+      "train_n": 6067,
+      "val_n": 1517,
+      "later_n": 3235,
+      "train_rate": 0.06889731333443218,
+      "val_rate": 0.05471324983520105,
+      "cut_value": 16.11,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.12487707011223273,
+          "val_ap": 0.1373302921626642,
+          "val_roc": 0.7065248441464602,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.28770754090492245,
+          "val_ap": 0.12431197213854282,
+          "val_roc": 0.6960729949085043,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.08205035123401364,
+          "val_ap": 0.06487393281286531,
+          "val_roc": 0.4997563475659962,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.14809521506568782,
+          "val_ap": 0.16183997963424654,
+          "val_roc": 0.7294701819831628,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.3871231425350391,
+          "val_ap": 0.15104025888143024,
+          "val_roc": 0.7347801246828317,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.08205035123401364,
+          "val_ap": 0.06487393281286531,
+          "val_roc": 0.4997563475659962,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.1476950409838365,
+          "val_ap": 0.17203127308190522,
+          "val_roc": 0.7442657659928417,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.4206331618436253,
+          "val_ap": 0.1744933404908595,
+          "val_roc": 0.7348725445715918,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.32585056974849325,
+          "val_ap": 0.17195518047735492,
+          "val_roc": 0.7642452655811531,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.12487707011223273,
+          "val_ap": 0.1373302921626642,
+          "val_roc": 0.7065248441464602,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.28770754090492245,
+          "val_ap": 0.12431197213854282,
+          "val_roc": 0.6960729949085043,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.09938873775099812,
+          "val_ap": 0.11760295919059237,
+          "val_roc": 0.5912520374384567,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.15148584645472118,
+          "val_ap": 0.16265596133036436,
+          "val_roc": 0.7165902102132379,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.35593447059747013,
+          "val_ap": 0.10758622556739501,
+          "val_roc": 0.7093142444254003,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.09938873775099812,
+          "val_ap": 0.11760295919059237,
+          "val_roc": 0.5912520374384567,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.15088261562213784,
+          "val_ap": 0.17309361911698623,
+          "val_roc": 0.73200752802003,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.39699475757361047,
+          "val_ap": 0.10954470759531429,
+          "val_roc": 0.7038362655643495,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.3380490380660438,
+          "val_ap": 0.14052395784525962,
+          "val_roc": 0.7461645746164576,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.12487707011223273,
+          "val_ap": 0.1373302921626642,
+          "val_roc": 0.7065248441464602,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.28770754090492245,
+          "val_ap": 0.12431197213854282,
+          "val_roc": 0.6960729949085043,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.1270060378804346,
+          "val_ap": 0.10335627602219741,
+          "val_roc": 0.556174488749979,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.16563814302661659,
+          "val_ap": 0.15747791611818007,
+          "val_roc": 0.7191107526339667,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.41092220947874053,
+          "val_ap": 0.1198468408463355,
+          "val_roc": 0.7141956949135453,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.1270060378804346,
+          "val_ap": 0.10335627602219741,
+          "val_roc": 0.556174488749979,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.16512199271249345,
+          "val_ap": 0.1618099063074278,
+          "val_roc": 0.7412915259363815,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.466768917093148,
+          "val_ap": 0.13230902269755024,
+          "val_roc": 0.7157080203659828,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.3525387011759643,
+          "val_ap": 0.1410138651811459,
+          "val_roc": 0.7552049200988052,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.12487707011223273,
+          "val_ap": 0.1373302921626642,
+          "val_roc": 0.7065248441464602,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.28770754090492245,
+          "val_ap": 0.12431197213854282,
+          "val_roc": 0.6960729949085043,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.131072943046199,
+          "val_ap": 0.11906947476247418,
+          "val_roc": 0.5418998168405841,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.1805214466332303,
+          "val_ap": 0.19709691117499636,
+          "val_roc": 0.7526843776780764,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.453767437809405,
+          "val_ap": 0.13903087975982661,
+          "val_roc": 0.7171783367780746,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.131072943046199,
+          "val_ap": 0.11906947476247418,
+          "val_roc": 0.5418998168405841,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.18238185936506962,
+          "val_ap": 0.20762885442931642,
+          "val_roc": 0.7705298180168372,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.5103130717544064,
+          "val_ap": 0.15270571545140038,
+          "val_roc": 0.723555309102519,
+          "val_base": 0.05471324983520105
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.38625605143298336,
+          "val_ap": 0.16431846016490598,
+          "val_roc": 0.7687150274739123,
+          "val_base": 0.05471324983520105
+        }
+      ]
+    },
+    {
+      "name": "15m_twap60_settlement",
+      "horizon": "15m",
+      "regime": "twap60",
+      "label_mode": "settlement",
+      "split_mode": "locked",
+      "train_n": 6067,
+      "val_n": 1517,
+      "later_n": 3235,
+      "train_rate": 0.10004944783253668,
+      "val_rate": 0.08833223467369809,
+      "cut_value": 209.76534857961235,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.30212770184812554,
+          "val_ap": 0.20719697884646215,
+          "val_roc": 0.7198875470802171,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.44878065877243467,
+          "val_ap": 0.18381007220423304,
+          "val_roc": 0.687899979495149,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.18939047261663122,
+          "val_ap": 0.17213294920817349,
+          "val_roc": 0.516317544598051,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.5832934561948168,
+          "val_ap": 0.4742135407368884,
+          "val_roc": 0.87593485932593,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.7111690154062711,
+          "val_ap": 0.4756538554956911,
+          "val_roc": 0.9007403330419486,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.18939047261663122,
+          "val_ap": 0.17213294920817349,
+          "val_roc": 0.516317544598051,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.5851020356413767,
+          "val_ap": 0.47195631648978353,
+          "val_roc": 0.8811851803887287,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.7237226520719583,
+          "val_ap": 0.4791608535798814,
+          "val_roc": 0.8979775741682046,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.6523541867354079,
+          "val_ap": 0.4368575960705102,
+          "val_roc": 0.9005622645989144,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.30212770184812554,
+          "val_ap": 0.20719697884646215,
+          "val_roc": 0.7198875470802171,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.44878065877243467,
+          "val_ap": 0.18381007220423304,
+          "val_roc": 0.687899979495149,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.24699420946238904,
+          "val_ap": 0.2424697767995011,
+          "val_roc": 0.5865142832475367,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.629310328572062,
+          "val_ap": 0.5344344278725889,
+          "val_roc": 0.8925923527697736,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.7559857999290335,
+          "val_ap": 0.5332137570221762,
+          "val_roc": 0.9189950464596756,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.24699420946238904,
+          "val_ap": 0.2424697767995011,
+          "val_roc": 0.5865142832475367,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.6330436983585029,
+          "val_ap": 0.5488193946572926,
+          "val_roc": 0.9059151099167935,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.766259376847767,
+          "val_ap": 0.5296696602456449,
+          "val_roc": 0.9211966199371905,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.7069263160335446,
+          "val_ap": 0.4897156467999931,
+          "val_roc": 0.9191785109161351,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.30212770184812554,
+          "val_ap": 0.20719697884646215,
+          "val_roc": 0.7198875470802171,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.44878065877243467,
+          "val_ap": 0.18381007220423304,
+          "val_roc": 0.687899979495149,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.20387703075836128,
+          "val_ap": 0.1990667318039797,
+          "val_roc": 0.5503124291773238,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.655243211049826,
+          "val_ap": 0.5421236970147297,
+          "val_roc": 0.8947021940190587,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.7599371517642589,
+          "val_ap": 0.5303275545865841,
+          "val_roc": 0.9162565696463453,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.20387703075836128,
+          "val_ap": 0.1990667318039797,
+          "val_roc": 0.5503124291773238,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.6589495324460105,
+          "val_ap": 0.5542787590940175,
+          "val_roc": 0.9057586255274602,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.7740712215907907,
+          "val_ap": 0.5267181672231224,
+          "val_roc": 0.9173924304723671,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.7086880309122722,
+          "val_ap": 0.4712011359903578,
+          "val_roc": 0.9154606576661163,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "rule",
+          "val_ap": null,
+          "error": "early_ratio is not in this feature set"
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.30212770184812554,
+          "val_ap": 0.20719697884646215,
+          "val_roc": 0.7198875470802171,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.44878065877243467,
+          "val_ap": 0.18381007220423304,
+          "val_roc": 0.687899979495149,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.15162488179302064,
+          "val_ap": 0.15168817720031755,
+          "val_roc": 0.5439505293489171,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.6541731728610882,
+          "val_ap": 0.5298896971680404,
+          "val_roc": 0.8962454538586891,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.7652012107879076,
+          "val_ap": 0.5613068378021183,
+          "val_roc": 0.9203548418428464,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.15162488179302064,
+          "val_ap": 0.15168817720031755,
+          "val_roc": 0.5439505293489171,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.657942139965861,
+          "val_ap": 0.54073017134407,
+          "val_roc": 0.9121960695438209,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.7780782631377183,
+          "val_ap": 0.5460603683950043,
+          "val_roc": 0.9204573660979269,
+          "val_base": 0.08833223467369809
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.7161884685334801,
+          "val_ap": 0.45397976844921556,
+          "val_roc": 0.9092876183075943,
+          "val_base": 0.08833223467369809
+        }
+      ]
+    },
+    {
+      "name": "5m_point_residual",
+      "horizon": "5m",
+      "regime": "point",
+      "label_mode": "residual",
+      "split_mode": "locked",
+      "train_n": 22579,
+      "val_n": 5645,
+      "later_n": 10656,
+      "train_rate": 0.10000442889410514,
+      "val_rate": 0.11142604074402125,
+      "cut_value": 48.24671833797949,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.22449388272429985,
+          "val_ap": 0.2482102842251906,
+          "val_roc": 0.7351606862409172,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.27636958048351157,
+          "val_ap": 0.24733504378374543,
+          "val_roc": 0.7285305426322702,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.1278245612304101,
+          "val_ap": 0.12535304750136977,
+          "val_roc": 0.4927655673534776,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.2575877920554218,
+          "val_ap": 0.3424627992761555,
+          "val_roc": 0.7961829504347988,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.3373790596514947,
+          "val_ap": 0.3624310773574947,
+          "val_roc": 0.7977351375432565,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.1278245612304101,
+          "val_ap": 0.12535304750136977,
+          "val_roc": 0.4927655673534776,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.2759616864522293,
+          "val_ap": 0.35267220544433775,
+          "val_roc": 0.8042511733814537,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.3695040746971187,
+          "val_ap": 0.37666383219667066,
+          "val_roc": 0.8055018588316522,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.3520317625879691,
+          "val_ap": 0.35562801777707187,
+          "val_roc": 0.793941938109231,
+          "val_base": 0.10965456155890169,
+          "cut_value": 71.56078021063945
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.24597250951714772,
+          "val_ap": 0.2680640832376665,
+          "val_roc": 0.7574515128694694,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.29080950695630353,
+          "val_ap": 0.26249856380852893,
+          "val_roc": 0.7460769417038767,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.140491658407605,
+          "val_ap": 0.15066388948872644,
+          "val_roc": 0.5398964965528432,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.2558824586712521,
+          "val_ap": 0.31996279363447994,
+          "val_roc": 0.7954355284076646,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.328500367912536,
+          "val_ap": 0.3577804391571323,
+          "val_roc": 0.8038269588192188,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.140491658407605,
+          "val_ap": 0.15066388948872644,
+          "val_roc": 0.5398964965528432,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.2904810246932082,
+          "val_ap": 0.3368153416346815,
+          "val_roc": 0.8067503543509735,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.37142993194784885,
+          "val_ap": 0.37353576279766004,
+          "val_roc": 0.8117030272603029,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.36440884039327154,
+          "val_ap": 0.3622621280495672,
+          "val_roc": 0.8078983500810126,
+          "val_base": 0.11142604074402125,
+          "cut_value": 48.24671833797949
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.23956499877728782,
+          "val_ap": 0.27935950872641657,
+          "val_roc": 0.7624251162790697,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.29560879357000813,
+          "val_ap": 0.2816190857399543,
+          "val_roc": 0.751809457364341,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.16745072511647138,
+          "val_ap": 0.18478096629890248,
+          "val_roc": 0.555499534883721,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.2593563281702389,
+          "val_ap": 0.3158347336576796,
+          "val_roc": 0.7872263565891473,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.34114078142542686,
+          "val_ap": 0.35056793822652665,
+          "val_roc": 0.7970948837209302,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.16745072511647138,
+          "val_ap": 0.18478096629890248,
+          "val_roc": 0.555499534883721,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.29341979290728204,
+          "val_ap": 0.3464322629183879,
+          "val_roc": 0.8093048062015503,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.39130294806114774,
+          "val_ap": 0.3847843858859388,
+          "val_roc": 0.8159305426356589,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.3778893150028194,
+          "val_ap": 0.3774988593458992,
+          "val_roc": 0.8079835658914728,
+          "val_base": 0.11426040744021258,
+          "cut_value": 30.71376135475894
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.22373849892448358,
+          "val_ap": 0.25563123343640987,
+          "val_roc": 0.7482536825578632,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.27417512034801106,
+          "val_ap": 0.2540268507488502,
+          "val_roc": 0.7387271784003355,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.2756558117062786,
+          "val_ap": 0.31173429957096177,
+          "val_roc": 0.6550748718588039,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.32014101283866736,
+          "val_ap": 0.3668930063987002,
+          "val_roc": 0.7913051636973751,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.41995235613867354,
+          "val_ap": 0.43227581439267726,
+          "val_roc": 0.8177788036865187,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.2756558117062786,
+          "val_ap": 0.31173429957096177,
+          "val_roc": 0.6550748718588039,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.3432617532870523,
+          "val_ap": 0.38788769222811337,
+          "val_roc": 0.8082099320952303,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.4500646614142209,
+          "val_ap": 0.4598810096778928,
+          "val_roc": 0.829758560818857,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.44729351244822435,
+          "val_ap": 0.44488124055987066,
+          "val_roc": 0.8179421049829297,
+          "val_base": 0.10841452612931798,
+          "cut_value": 14.558068573681114
+        }
+      ]
+    },
+    {
+      "name": "5m_twap60_residual",
+      "horizon": "5m",
+      "regime": "twap60",
+      "label_mode": "residual",
+      "split_mode": "locked",
+      "train_n": 18202,
+      "val_n": 4550,
+      "later_n": 9703,
+      "train_rate": 0.10004395121415229,
+      "val_rate": 0.08175824175824176,
+      "cut_value": 39.322511058987175,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.2426260364316848,
+          "val_ap": 0.18238793561613612,
+          "val_roc": 0.7254245562646023,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.3048342971630329,
+          "val_ap": 0.20605092180225823,
+          "val_roc": 0.7349799096113446,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.1728165562156796,
+          "val_ap": 0.17045821622690113,
+          "val_roc": 0.5830370930355732,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.38475716378805735,
+          "val_ap": 0.3796711430067874,
+          "val_roc": 0.8303255320646814,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.45517808742632854,
+          "val_ap": 0.3882496659116196,
+          "val_roc": 0.8513166491323991,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.1728165562156796,
+          "val_ap": 0.17045821622690113,
+          "val_roc": 0.5830370930355732,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.3865618214052163,
+          "val_ap": 0.3770476169093929,
+          "val_roc": 0.8299722149299847,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.4662358058947983,
+          "val_ap": 0.3872816413002876,
+          "val_roc": 0.8517778694516215,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.4432239618228658,
+          "val_ap": 0.36791237613161615,
+          "val_roc": 0.8473630501335302,
+          "val_base": 0.07978021978021978,
+          "cut_value": 66.40972875716088
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.23442475020106304,
+          "val_ap": 0.19534323591890798,
+          "val_roc": 0.7353315111927815,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.30348463733824416,
+          "val_ap": 0.21011695803347927,
+          "val_roc": 0.7397977501196746,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.19016561090933612,
+          "val_ap": 0.1871966588271623,
+          "val_roc": 0.5927908347359698,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.35145476402861386,
+          "val_ap": 0.33310761925799093,
+          "val_roc": 0.8137852138956233,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.4228895874418409,
+          "val_ap": 0.3098077160124986,
+          "val_roc": 0.823778998543317,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.19016561090933612,
+          "val_ap": 0.1871966588271623,
+          "val_roc": 0.5927908347359698,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.35238279291431823,
+          "val_ap": 0.33484522299422775,
+          "val_roc": 0.816780936497887,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.44019976699439145,
+          "val_ap": 0.3073974002347608,
+          "val_roc": 0.8247392897769679,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.42871713799604855,
+          "val_ap": 0.3079190665615754,
+          "val_roc": 0.8219462417064296,
+          "val_base": 0.08175824175824176,
+          "cut_value": 39.322511058987175
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.2151974777544672,
+          "val_ap": 0.15991714679675537,
+          "val_roc": 0.6877503483106933,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.28082256802871486,
+          "val_ap": 0.1640127106747389,
+          "val_roc": 0.6890965307230519,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.18029878620217527,
+          "val_ap": 0.16186493238463706,
+          "val_roc": 0.5494056948798329,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.28318569012248185,
+          "val_ap": 0.26462882829141765,
+          "val_roc": 0.7574816368553691,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.38144098936238086,
+          "val_ap": 0.2513443010030865,
+          "val_roc": 0.7712834480709735,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.18029878620217527,
+          "val_ap": 0.16186493238463706,
+          "val_roc": 0.5494056948798329,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.28470527285843383,
+          "val_ap": 0.2621051320724909,
+          "val_roc": 0.7589529934230745,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.3866390733481533,
+          "val_ap": 0.25209660896239433,
+          "val_roc": 0.774915739545557,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.3752686149649245,
+          "val_ap": 0.2498475282911389,
+          "val_roc": 0.7717578933349724,
+          "val_base": 0.08219780219780219,
+          "cut_value": 22.29917572024405
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.18114049670050206,
+          "val_ap": 0.15963500418422474,
+          "val_roc": 0.6530528954522479,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.23949213527627355,
+          "val_ap": 0.1548535349333809,
+          "val_roc": 0.6504015200156646,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.16012511260181345,
+          "val_ap": 0.1392435813054972,
+          "val_roc": 0.5496572223512429,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.21937187388374174,
+          "val_ap": 0.22291001431013405,
+          "val_roc": 0.7042862574737139,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.31765136415617434,
+          "val_ap": 0.2220498469950703,
+          "val_roc": 0.706725602564628,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.16012511260181345,
+          "val_ap": 0.1392435813054972,
+          "val_roc": 0.5496572223512429,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.2231634283374303,
+          "val_ap": 0.21688560714016336,
+          "val_roc": 0.7088575748054444,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.32074236022628977,
+          "val_ap": 0.20592387676068405,
+          "val_roc": 0.713256421815731,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.3151367769145556,
+          "val_ap": 0.20617337090863286,
+          "val_roc": 0.7058145835894774,
+          "val_base": 0.09362637362637363,
+          "cut_value": 8.486616861787043
+        }
+      ]
+    },
+    {
+      "name": "15m_twap60_residual",
+      "horizon": "15m",
+      "regime": "twap60",
+      "label_mode": "residual",
+      "split_mode": "locked",
+      "train_n": 6067,
+      "val_n": 1517,
+      "later_n": 3235,
+      "train_rate": 0.10004944783253668,
+      "val_rate": 0.07448912326961107,
+      "cut_value": 42.37285322746972,
+      "candidates": [
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.2593053789511974,
+          "val_ap": 0.17201690669288322,
+          "val_roc": 0.7329753431621759,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 120,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.38155348159317265,
+          "val_ap": 0.15127184050841602,
+          "val_roc": 0.699059481443823,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.21057529220576562,
+          "val_ap": 0.18775106278069364,
+          "val_roc": 0.5885930350788001,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.37691355153042755,
+          "val_ap": 0.3713559152058864,
+          "val_roc": 0.834818251143874,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.5172872345963215,
+          "val_ap": 0.39732246552045763,
+          "val_roc": 0.8566471784443315,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.21057529220576562,
+          "val_ap": 0.18775106278069364,
+          "val_roc": 0.5885930350788001,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.3771258411552364,
+          "val_ap": 0.36875579411386716,
+          "val_roc": 0.8281964921199796,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 120,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.5327463444204529,
+          "val_ap": 0.3552268229506207,
+          "val_roc": 0.8429461108286731,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 120,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.4964638055497921,
+          "val_ap": 0.38674942620183583,
+          "val_roc": 0.8532791052364006,
+          "val_base": 0.07382992748846408,
+          "cut_value": 73.24457619896423
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.24617652665435139,
+          "val_ap": 0.184872978512301,
+          "val_roc": 0.7512858331442401,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 60,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.36061069550754205,
+          "val_ap": 0.1658406815967321,
+          "val_roc": 0.7381501651413156,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.22972905167762486,
+          "val_ap": 0.24301680625740163,
+          "val_roc": 0.6206603131381893,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.3584598233851127,
+          "val_ap": 0.36405537674110666,
+          "val_roc": 0.8449058316314954,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.5306277099392063,
+          "val_ap": 0.34110024400033173,
+          "val_roc": 0.8349217154526888,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.22972905167762486,
+          "val_ap": 0.24301680625740163,
+          "val_roc": 0.6206603131381893,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.35998150963738756,
+          "val_ap": 0.35576489373070924,
+          "val_roc": 0.8423971963794972,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 60,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.5477126736531563,
+          "val_ap": 0.32456741395393934,
+          "val_roc": 0.8433615712376774,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 60,
+          "features": "inside",
+          "model": "rf",
+          "train_ap": 0.49039450631661174,
+          "val_ap": 0.3591339413747871,
+          "val_roc": 0.8462736051231626,
+          "val_base": 0.07448912326961107,
+          "cut_value": 42.37285322746972
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.21158191358201422,
+          "val_ap": 0.18474138903082438,
+          "val_roc": 0.741843673816939,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 30,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.3289107976054887,
+          "val_ap": 0.17302438319141725,
+          "val_roc": 0.7270532246211989,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.2023078753429963,
+          "val_ap": 0.20769302417781327,
+          "val_roc": 0.5995730832487665,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.26197050294392044,
+          "val_ap": 0.28068178348821216,
+          "val_roc": 0.7757812226615809,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 30,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.45685394371209764,
+          "val_ap": 0.22770558549701728,
+          "val_roc": 0.7976461256721605,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.2023078753429963,
+          "val_ap": 0.20769302417781327,
+          "val_roc": 0.5995730832487665,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.25935703861737724,
+          "val_ap": 0.281352929144105,
+          "val_roc": 0.7889094959816171,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.464838728069678,
+          "val_ap": 0.247355087419345,
+          "val_roc": 0.8029125987099183,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 30,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.4303983501637467,
+          "val_ap": 0.2518464960595457,
+          "val_roc": 0.8068726598313329,
+          "val_base": 0.08108108108108109,
+          "cut_value": 22.494617054994862
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "logit",
+          "train_ap": 0.16845791826763423,
+          "val_ap": 0.15710809460755276,
+          "val_roc": 0.6676129426129427,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        },
+        {
+          "cutoff": 10,
+          "features": "context",
+          "model": "hgb",
+          "train_ap": 0.31085738616625264,
+          "val_ap": 0.15881781187282312,
+          "val_roc": 0.6693620268620268,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "rule",
+          "train_ap": 0.17753231239618678,
+          "val_ap": 0.1515591113523106,
+          "val_roc": 0.5614835164835166,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "logit",
+          "train_ap": 0.22624638313946724,
+          "val_ap": 0.22551513971393167,
+          "val_roc": 0.7208852258852259,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        },
+        {
+          "cutoff": 10,
+          "features": "inside",
+          "model": "hgb",
+          "train_ap": 0.428563600461918,
+          "val_ap": 0.18047049130443107,
+          "val_roc": 0.6962759462759464,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rule",
+          "train_ap": 0.17753231239618678,
+          "val_ap": 0.1515591113523106,
+          "val_roc": 0.5614835164835166,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "logit",
+          "train_ap": 0.22657633018201753,
+          "val_ap": 0.2286651906081418,
+          "val_roc": 0.7261904761904763,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "hgb",
+          "train_ap": 0.47395497692751887,
+          "val_ap": 0.18896408364808487,
+          "val_roc": 0.6943101343101343,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        },
+        {
+          "cutoff": 10,
+          "features": "both",
+          "model": "rf",
+          "train_ap": 0.4089101811635485,
+          "val_ap": 0.22880563561274336,
+          "val_roc": 0.7378021978021978,
+          "val_base": 0.07712590639419907,
+          "cut_value": 9.508091300868248
+        }
+      ]
+    }
+  ]
+}
